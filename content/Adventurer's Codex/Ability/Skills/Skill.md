@@ -1,18 +1,5 @@
 
 ---
-A **Skill** consists of exactly **three main layers**:
-
-```
-Skill
-├─ Description
-├─ Values
-└─ Effects
-   ├─ Status
-   └─ Property
-```
-
-
----
 
 ## I. Description — Narrative Contract
 Defines **fantasy and intent only**.
