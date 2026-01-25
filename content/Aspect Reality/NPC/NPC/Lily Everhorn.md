@@ -1,0 +1,1 @@
+Human, Blond, Glasses, Green Eyes, Green clothes theme, Flower theme, Nice ""Assets", Blue dress and corset, Vanilla, Innocent, Calm, Less-talk __ PookieRose (Youtube) but in the sense that a real NPC that Talent in magic but don't have financial to study at the kingdom
