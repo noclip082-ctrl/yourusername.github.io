@@ -1,3 +1,0 @@
-Related tag: #equipment 
-
----
