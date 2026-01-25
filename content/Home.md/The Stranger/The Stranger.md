@@ -1,0 +1,9 @@
+
+---
+You always knew you were different. From birth, there was something inside of you that set you apart from everyone else, a sign that you were destined for greatness. And so it was not entirely shocking when you got a little older and discovered who you were: the Chosen One, the hero spoken of in The Prophecy.
+
+Before your head fills too much with that "you are the Chosen One" vibe, I have to break it down for you so you can realise that The 'Chosen One' here is not capable of saving the world. Rather, their role is to open the way to something—power of some sort—that can be used to save the world or doom it. You'll start as a pathetic weakling who starts with just the rags on your back and can barely swing a sword, and you'll need to earn your titles and rank in various guilds with both skill and dedication.
+
+So, technically, you start as a sort of "Chosen one"; what was more unexpected was when you arrived at the legendary training complex. Multiple people are competing for the chosen position, several others like you, each with an equally valid claim to being the Chosen One, and few people think you've got what it takes, so you need to do a lot to prove yourself. The key point is that this kind of progression doesn't necessarily involve significant improvement in physical manifestations, such as strength, prowess, and magical ability. They get noticed eventually as they gain power and accomplish good deeds and even get chosen to be her guardians.
+
+Though according to the Prophecy, at this point, before the end of their journey, they are still kind of a background character, no different than a distant king. Those do their thing on their own, running adventures of their choosing normally, but maybe they start crossing paths with others and become the real Chosen One.
