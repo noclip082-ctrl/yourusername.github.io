@@ -1,15 +1,4 @@
 
----
-
-## I. Description — Narrative Contract
-Defines **fantasy and intent only**.
-- Communicates theme, origin, and expectation
-- Sets player intuition (e.g. aggressive, sacrificial, precise)
-
-**Does not contain mechanics, conditions, or exceptions.**
-
----
-
 ## II. Values — Isolated Numeric Layer
 Purely quantitative parameters:
 - Damage, scaling
